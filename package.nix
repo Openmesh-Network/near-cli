@@ -7,13 +7,13 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "near-cli-rs";
-  version = "0.32.0";
+  version = "0.33.0";
 
   src = fetchFromGitHub {
     owner = "near";
     repo = "near-cli-rs";
     tag = "v${version}";
-    hash = "sha256-R0YM3d2EayB0XeMcQ9s5bQqym4E6btIUfEulSa45DMQ=";
+    hash = "sha256-kKA6O6L4yYnm2F8/DVi1pNi/DIQbFNtsIgMbEbtkk5A=";
   };
   cargoLock = {
     lockFile = "${src}/Cargo.lock";
